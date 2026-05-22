@@ -14,7 +14,7 @@
 
 ## À propos
 
-Administrateur systèmes chez **Atos / Eviden** avec une expérience solide en infrastructure Linux, je construis activement mes compétences **DevOps/SRE** à travers un homelab production-ready sur serveurs Dell PowerEdge physiques.
+En **reconversion professionnelle vers le DevOps/SRE**, je viens de 4 ans comme technicien maintenance informatique (2022–2026). J'ai construit mes compétences cloud-native sur du matériel réel — des serveurs Dell PowerEdge physiques, pas des simulateurs.
 
 - **28/30 services** déployés sur 2 Dell T310 (Proxmox, K3s, monitoring complet)
 - Stack observabilité : **Prometheus · Grafana · ELK 8.11** opérationnels
